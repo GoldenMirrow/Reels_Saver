@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="facebook_blue">#4267B2</color>
+    <color name="instagram_pink">#FF4EF9</color>
+    <color name="youtube_red">#B60A00</color>
+    <color name="spotify_green">#00Ff00</color>
+    <color name="tiktok_black">#000000</color>
+    <color name="pinterest">#D90C00</color>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reels Saver</string>
+
+    <!-- Spinner -->
+    <string name="select_platform">Selecciona una plataforma</string>
+
+    <!-- Array de plataformas -->
+    <string-array name="platforms_array">
+        <item>Facebook</item>
+        <item>Instagram</item>
+        <item>Spotify</item>
+        <item>Spotify Search</item>
+        <item>TikTok</item>
+        <item>Pinterest</item>
+        <item>YouTube</item>
+    </string-array>
+</resources>
